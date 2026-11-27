@@ -80,7 +80,7 @@ Once the operation is complete, a success or failure notification is triggered t
 
     >[!NOTE]
     >
-    >The <i>Note: A new version will be created for the uploaded file.</i> message appears when your administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. If the option is disabled, no new version is created. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
+    >The <i>Note: A new version will be created for the uploaded file.</i> message appears when your administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
     
 
     If a file is already checked out for edits by another user, and you attempt to upload and overwrite the existing file, then it fails and displays an error.
@@ -101,7 +101,7 @@ Once the operation is complete, a success or failure notification is triggered t
 
 When the file is overwritten, there is no change in the file name or its UUID.
 
->The <i>Note: A new version will be created for the uploaded file.</i> message appears when your Administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. If the option is disabled, no new version is created. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
+>The <i>Note: A new version will be created for the uploaded file.</i> message appears when your Administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
 
 
 *Drag-and-drop file at different location*: You are given the options to **Overwrite Existing File\(s\)**, **Move File\(s\) to New Location**.
@@ -112,7 +112,8 @@ If you choose the **Overwrite Existing File\(s\)** option, then the file that is
 
 If you choose the **Move File\(s\) to New Location** option, then the existing file is moved to the current location and then it is overwritten with the file being uploaded. Moving a file to the new location does not break any existing references from or to the file.
 
->The <i>Note: A new version will be created for the uploaded file.</i> message appears when your Administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. If the option is disabled, no new version is created. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
+>The <i>Note: A new version will be created for the uploaded file.</i> message appears when your Administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
+
 ## Move files in bulk {#move-files-bulk}
 
 Experience Manager Guides comes with the Bulk Move Tool that helps an administrator to move a folder having large number of files from one location to another. This tool can easily move files within one or more folders into a different folder in your Adobe Experience Manager repository. One of the major features of this tool is that it not only moves a large number of files, but it also maintains the references to and from the files being moved. You can tweak the number of files that you can move in batches without hampering the authoring and publishing tasks.
