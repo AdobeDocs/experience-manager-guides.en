@@ -78,11 +78,9 @@ Once the operation is complete, a success or failure notification is triggered t
 
     If you choose the **Keep Both File\(s\)** option, a new copy of the file is created with a suffix \(like filename0.extension\). A new UUID is also assigned to the newly copied file.
 
-    With Overwrite existing file\(s\) option, if you choose the option to create a version from the existing working copy, then a new version from the working copy of the document is also created.
-
     >[!NOTE]
     >
-    > **Create new Version for Uploaded File** feature must be enabled by your administrator. If this feature is enabled, a new version for the uploaded file is created. If the option is deselected, then a version of the uploaded file is not created. For more details, view *Create New Version for Uploaded File* section in the Install and configure Adobe Experience Manager Guides as a Cloud Service.
+    > **Create new Version for Uploaded File (create.ver.new.content)** feature must be enabled by your Administrator. If this feature is enabled, a new version for the uploaded file is created. If the option is deselected, then a version of the uploaded file is not created. For more details, view *Create New Version for Uploaded File* section in the Install and configure Adobe Experience Manager Guides as a Cloud Service.
 
     If a file is already checked out for edits by another user, and you attempt to upload and overwrite the existing file, then it fails and displays an error.
 
