@@ -78,17 +78,16 @@ Once the operation is complete, a success or failure notification is triggered t
 
     If you choose the **Keep Both File\(s\)** option, a new copy of the file is created with a suffix \(like filename0.extension\). A new UUID is also assigned to the newly copied file.
 
-    With Overwrite existing file\(s\) option, if you choose the option to create a version from the existing working copy, then a new version from the working copy of the document is also created.
-
     >[!NOTE]
     >
-    > **Create new Version for Uploaded File** feature must be enabled by your administrator. If this feature is enabled, a new version for the uploaded file is created. If the option is deselected, then a version of the uploaded file is not created. For more details, view *Create New Version for Uploaded File* section in the Install and configure Adobe Experience Manager Guides as a Cloud Service.
+    >The <i>Note: A new version will be created for the uploaded file.</i> message appears when your administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
+    
 
     If a file is already checked out for edits by another user, and you attempt to upload and overwrite the existing file, then it fails and displays an error.
 
     >[!NOTE]
     >
-    >The **Overwrite Checked out File on Upload** feature must be disabled by your administrator. If this feature is enabled, you can overwrite checked-out files. If the feature is not enabled, then a checked out file is prevented from being overwritten. For more details, view *Overwrite Checked out File on Upload* section in the Install and configure Adobe Experience Manager Guides as a Cloud Service.
+    >The **Overwrite Checked out File on Upload** feature must be disabled by your Administrator. If this feature is enabled, you can overwrite checked-out files. If the feature is not enabled, then a checked out file is prevented from being overwritten. For more details, view [Overwrite Checked out File on Upload](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload) section in the Version management article.
 
 
 -   *Drag-and-drop files at different location*: A new copy of the file is created and a new UUID is also assigned to it at the new location. Here, the file name is same as the original file name.
@@ -102,7 +101,7 @@ Once the operation is complete, a success or failure notification is triggered t
 
 When the file is overwritten, there is no change in the file name or its UUID.
 
-**Create new Version for Uploaded File** feature must be enabled by your administrator. If this feature is enabled, a new version for the uploaded file is created. If the option is deselected, then a version of the uploaded file is not created. For more details, view *Create New Version for Uploaded file* section in the Install and configure Adobe Experience Manager Guides as a Cloud Service.
+>The <i>Note: A new version will be created for the uploaded file.</i> message appears when your Administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
 
 
 *Drag-and-drop file at different location*: You are given the options to **Overwrite Existing File\(s\)**, **Move File\(s\) to New Location**.
@@ -113,7 +112,7 @@ If you choose the **Overwrite Existing File\(s\)** option, then the file that is
 
 If you choose the **Move File\(s\) to New Location** option, then the existing file is moved to the current location and then it is overwritten with the file being uploaded. Moving a file to the new location does not break any existing references from or to the file.
 
-With replace or moving the files, if you choose the option to create a version from the existing copy, then a new version from the working copy of the document is created; the new file is either replaced at the existing location or moved to the new location.
+>The <i>Note: A new version will be created for the uploaded file.</i> message appears when your Administrator enables the **Create new Version for Uploaded File (create.ver.new.content)** feature. When this feature is enabled, a new version is created for the uploaded file. For more information, view the [Create New Version for Uploaded File](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) section in the Version management article.
 
 ## Move files in bulk {#move-files-bulk}
 
