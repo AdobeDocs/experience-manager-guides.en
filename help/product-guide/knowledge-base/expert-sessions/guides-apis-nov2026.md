@@ -16,7 +16,7 @@ In this session, you will learn how to use AEM Guides APIs to automate content i
 
 ## Session recording
 
-> [!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
 
 ## Highlights
 
