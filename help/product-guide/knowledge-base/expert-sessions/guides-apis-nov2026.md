@@ -3,7 +3,6 @@ title: AEM Guides - APIs
 description: Learn how to connect the content supply chain with AEM Guides REST APIs and the Java SDK to automate content ingestion, translation, publishing, and asset post-processing
 feature: Developer Tools, APIs
 role: Developer, Admin, Leader
-
 ---
 
 # Connecting the content supply chain with AEM Guides APIs
