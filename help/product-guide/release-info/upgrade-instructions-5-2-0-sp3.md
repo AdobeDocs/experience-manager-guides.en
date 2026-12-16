@@ -49,6 +49,7 @@ For more details, view [Configure and use the API JAR from Maven Central reposit
 
 | Release | Oxygen Connector Windows | Oxygen Connector Mac | Edit in Oxygen Windows | Edit in Oxygen Mac |
 | --- | --- | --- |--- |--- |
+| 5.2.0 Service Pack 3 (UUID) | 3.9-uuid.2|3.9-uuid.2 |2.3 | 2.3  |
 | 5.2.0 Service Pack 3 (UUID) | 3.8-uuid.1|3.8-uuid.1 |2.3 | 2.3  |
 
 ### Knowledge base template version
