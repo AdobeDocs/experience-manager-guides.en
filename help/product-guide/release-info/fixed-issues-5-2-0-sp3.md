@@ -52,7 +52,7 @@ Learn about [upgrade instructions for the 5.2.0 Service Pack 3 release](upgrade-
 
 ## Baseline
 
-- A preset’s saved baseline selection incorrectly displays as *No Baseline* after the baseline is deleted or while a dynamic baseline is still being created. (GUIDES-52690)
+- A preset's saved baseline selection incorrectly displays as *No Baseline* after the baseline is deleted or while a dynamic baseline is still being created. (GUIDES-52690)
 - In some cases, dynamic baselines remain stuck in the processing state after a failed rebuild, causing export and output generation to use outdated topic and map versions without displaying any error. (GUIDES-56739) 
 
 ## Review
@@ -65,6 +65,11 @@ Learn about [upgrade instructions for the 5.2.0 Service Pack 3 release](upgrade-
 - The Move API, Rename API, and Assets UI prevent renaming a DITA asset with a GUID-based filename to a human-readable filename. Assets can now be renamed to human-readable filenames, however renaming a GUID-based filename to another GUID-based filename is still not allowed. (GUIDES-43006, GUIDES-59684) 
 - When a non-DITA asset, such as an image, that was migrated from a non-UUID setup to a UUID setup is reverted or branched to another version, its UUID changes. Existing references to the asset no longer resolve, and the image appears broken in the topics that reference it. (GUIDES-58414) 
 - Installing the Experience Manager Guides Service Pack removes previously installed external tools, such as ACS Commons, from the AEM **Tools** section. (GUIDES-60365)
+
+## Oxygen Connector
+
+- When opening a large DITA map in Oxygen XML Author using the UUID AEM Guides connector, Oxygen becomes unresponsive, and checking out the map takes longer than expected. (GUIDES-13646)
+- When authoring a file opened through the UUID AEM Guides connector in Oxygen XML Author, the Attribute Chooser displays only attribute values from the global folder profile. Values defined in the folder-level profile applied to the file's folder are not displayed. (GUIDES-62204)
 
 ## Known issues
 

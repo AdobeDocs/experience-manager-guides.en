@@ -63,9 +63,14 @@ Learn about [upgrade instructions for the 5.2.0 Service Pack 1 release](upgrade-
 
 ## Platform
 
-- Using `scope="external"` for a reference to DAM content within a topic or map causes the asset’s relative path to be substituted with a GUID. (GUIDES-35605)
+- Using `scope="external"` for a reference to DAM content within a topic or map causes the asset's relative path to be substituted with a GUID. (GUIDES-35605)
 - For content created before UUID migration, downloading a map with the **Retain file hierarchy** and **Use actual file name** options selected incorrectly converts the `href` values of `topicref`, `xref`, and `conref` elements with `scope="external"` to GUID-based filenames instead of retaining the original relative filepaths. As a result, the external references are broken. (GUIDES-46526)
 - When uploading assets through Assets UI, the upload status is not shown. (GUIDES-7207)
+
+## Oxygen Connector
+
+- When opening a large DITA map in Oxygen XML Author using the UUID AEM Guides connector, Oxygen becomes unresponsive, and checking out the map takes longer than expected. (GUIDES-13646)
+- When authoring a file opened through the UUID AEM Guides connector in Oxygen XML Author, the Attribute Chooser displays only attribute values from the global folder profile. Values defined in the folder-level profile applied to the file's folder are not displayed. (GUIDES-62204)
 
 ## Known issues
 
